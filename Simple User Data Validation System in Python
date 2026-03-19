@@ -1,0 +1,36 @@
+#NAME
+while True:
+    Name = str(input("Enter a your name: "))
+    if len(Name) > 3:
+        break
+    else:
+        print("Name must have more than 3 characters")
+
+#AGE
+while True:
+    Age = int(input("Enter a your Age: "))
+    if Age > 0 and Age < 150:
+        break
+    else:
+        print("Age must have between 0 and 150")
+#SALARY
+while True:
+    Salary = float(input("Enter a your Salary: "))
+    if Salary > 0:
+        break
+    else:
+        print("Salary must have more than 0 dollars")
+#GENDER
+while True:
+    Gender = str(input("Enter a your Gender (M/F): ")).upper()
+    if Gender == "M" or Gender == "F":
+        break
+    else:
+        print("Gender must have between M or F")
+#MARITALSTATUS
+while True:
+    MaritalStatus = str(input("Enter a your Marital Status (S,C,V,D): ")).upper()
+    if MaritalStatus in ["S", "C", "V", "D"]:
+        break
+    else:
+        print("MaritalStatus must have between S or C or V or D")
